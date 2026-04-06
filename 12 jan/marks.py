@@ -1,3 +1,4 @@
+#Declare the value of a , b and c and find which is greater and invalid and smaller.
 a=50
 b=80
 c=10
