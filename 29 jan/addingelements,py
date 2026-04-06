@@ -1,0 +1,6 @@
+l1=["a","b","c","d",5,6,9,6,9,"e","f","g"]
+l1.append(45)
+l1.append(56)
+l1.insert(0,420)
+l1.extend([45,56,63,96])
+print(l1)

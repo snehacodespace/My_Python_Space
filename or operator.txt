@@ -1,0 +1,4 @@
+a=1o
+b=20
+c=(a>b) or (a<b)
+print(c)
